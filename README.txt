@@ -1,2 +1,2 @@
-Barcode Scanner Lab v0.1.3.1
-Upload all three files to repository root together. Update checks use version.json; bump it and the running version together in future releases. Existing storage key unchanged. Import merges JSON history, skipping exact duplicates. If old installed app stays cached, export JSON first, verify backup in Files, then install from fresh Safari URL and import if necessary. No scanner changes.
+Barcode Scanner Lab v0.1.3.2
+Deploy all three files to GitHub Pages root. Use Check for updates then Apply update in v0.1.3.1. Export history first. Native video default; explicit and canvas experimental alternatives. Camera released after each scan; iOS permission persistence is browser controlled. Default zoom 1.25x. JSON includes dimension changes and permission states where available. Device validation pending.
