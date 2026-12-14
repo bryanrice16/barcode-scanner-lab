@@ -1,2 +1,2 @@
-Barcode Scanner Lab v0.1.3
-Replace index.html and README.txt in GitHub Pages root. Existing history key unchanged. Dedicated full-screen default, 1.5x experimental zoom; embedded mode remains available. Full frame means visible viewport. Native zoom attempted when reported, digital crop fallback. Test on iPhone; external decoders require internet.
+Barcode Scanner Lab v0.1.3.1
+Upload all three files to repository root together. Update checks use version.json; bump it and the running version together in future releases. Existing storage key unchanged. Import merges JSON history, skipping exact duplicates. If old installed app stays cached, export JSON first, verify backup in Files, then install from fresh Safari URL and import if necessary. No scanner changes.
